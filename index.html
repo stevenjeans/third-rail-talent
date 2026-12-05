@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Third Rail Talent | Boutique Talent Agency, New York</title>
+  <meta name="description" content="Third Rail Talent is a boutique New York talent agency. Personalized representation for actors, creators, artists and performers across film, television, theater and digital media.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0a10">
+  <meta property="og:title" content="Third Rail Talent">
+  <meta property="og:description" content="Real talent. Real impact. Boutique talent agency, New York.">
+  <meta property="og:image" content="img/hero-tunnel.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Inter:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-tunnel.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a class="logo" href="#top" aria-label="Third Rail Talent, back to top">Third Rail <b>Talent</b></a>
+    <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#roster">Roster</a>
+      <a href="#availability">Availability</a>
+      <a href="#agents">Agents</a>
+      <a href="#membership">Membership</a>
+      <a href="#join">Join</a>
+      <button class="btn btn--primary btn--sm" type="button" data-open-call>Book a call</button>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+  <div class="railbar" aria-hidden="true"><i></i></div>
+
+  <!-- ============ LINE MAP (desktop) — filled by main.js ============ -->
+  <nav class="linemap" aria-label="Page sections">
+    <div class="linemap__track"><i class="linemap__fill"></i></div>
+    <ol id="linemap-list"></ol>
+  </nav>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__streak" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <p class="hero__concept">Website concept by Automative</p>
+      <div class="wrap hero__content">
+        <p class="eyebrow">Boutique talent agency · New York</p>
+        <h1>Real talent.<br><em>Real impact.</em></h1>
+        <p class="hero__lede">Personalized representation for actors, creators, artists and performers across film, television, theater and digital media.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#availability">Check availability</a>
+          <a class="btn btn--ghost" href="#roster">Meet the roster</a>
+        </div>
+        <a class="board" id="board" href="#roster" aria-label="Next stop: The Roster">
+          <span class="board__label">Next stop</span>
+          <span class="board__text" id="board-text" aria-hidden="true">THE ROSTER · 7 TALENT</span>
+          <span class="board__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ STOP 01 — START HERE ============ -->
+    <section class="section" id="start" data-station="Start here">
+      <div class="wrap">
+        <p class="eyebrow reveal">Stop 01 · How can we help?</p>
+        <h2 class="reveal">Start <em>here.</em></h2>
+        <div class="doors">
+          <a class="door door--hot reveal" href="#availability">
+            <span class="door__title">Casting or a brand?</span>
+            <span class="door__sub">Check talent availability and request a hold.</span>
+            <span class="door__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="door reveal" href="#join">
+            <span class="door__title">Talent looking for representation?</span>
+            <span class="door__sub">Submit your headshot and reel in two minutes.</span>
+            <span class="door__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="door reveal" href="#membership">
+            <span class="door__title">Third Rail Membership</span>
+            <span class="door__sub">Private access, industry connection, community.</span>
+            <span class="door__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STOP 02 — ROSTER ============ -->
+    <section class="section" id="roster" data-station="The Roster">
+      <div class="wrap">
+        <p class="eyebrow reveal">Stop 02 · The roster</p>
+        <h2 class="reveal">Meet the <em>talent.</em></h2>
+        <p class="section__lede reveal">Actors, creators, artists and performers we're proud to represent. Tap a card for details.</p>
+        <div class="lines reveal" role="group" aria-label="Filter the roster">
+          <button class="line" type="button" data-filter="all" aria-pressed="true"><i>A</i>All</button>
+          <button class="line" type="button" data-filter="screen" aria-pressed="false"><i>S</i>On screen</button>
+          <button class="line" type="button" data-filter="stage" aria-pressed="false"><i>T</i>On stage</button>
+          <button class="line" type="button" data-filter="art" aria-pressed="false"><i>W</i>Art &amp; writing</button>
+          <button class="line" type="button" data-filter="lens" aria-pressed="false"><i>L</i>The lens</button>
+        </div>
+        <ul class="roster" id="roster-grid"></ul>
+        <p class="roster__count" id="roster-count" aria-live="polite">Showing 7 of 7</p>
+      </div>
+    </section>
+
+    <!-- ============ PROOF BAND (not a station) ============ -->
+    <section class="proof" id="proof">
+      <div class="wrap">
+        <dl class="stats">
+          <div class="reveal"><dt>7</dt><dd>Talent on the roster</dd></div>
+          <div class="reveal"><dt>3</dt><dd>Founding agents</dd></div>
+          <div class="reveal"><dt>4</dt><dd>Film · Television · Theater · Digital</dd></div>
+          <div class="reveal"><dt>NYC</dt><dd>Based in New York</dd></div>
+        </dl>
+        <ul class="values reveal" aria-label="Our values">
+          <li>Integrity</li><li>Passion</li><li>Respect</li><li>Excellence</li><li>Collaboration</li>
+        </ul>
+        <!-- Quote slot: stays hidden until Third Rail supplies a real client quote. To use it, fill in the
+             text and name, then delete the word "hidden" from the next line. Never put sample text here. -->
+        <figure class="quote" hidden>
+          <blockquote></blockquote>
+          <figcaption></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ STOP 03 — AVAILABILITY ============ -->
+    <section class="section" id="availability" data-station="Availability">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow reveal">Stop 03 · For casting &amp; brands</p>
+          <h2 class="reveal">Check availability, <em>not your inbox.</em></h2>
+          <p class="section__lede reveal">Tell us who, what and when. An agent will follow up by email with a hold or options.</p>
+        </div>
+        <form class="form js-form reveal" data-success="Your request is with the agents. We'll follow up by email.">
+          <input type="hidden" name="subject" value="Availability request — Third Rail Talent website">
+          <input type="hidden" name="from_name" value="Third Rail Talent Website">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="field"><span>Talent</span>
+            <select name="talent" id="talent-select" required></select>
+          </label>
+          <div class="field-row">
+            <label class="field"><span>Project</span>
+              <select name="project" id="project-select" required>
+                <option value="">Choose one</option>
+                <option>Commercial</option><option>Film</option><option>Television</option><option>Theater</option>
+                <option>Digital / social</option><option>Brand campaign</option><option>Editorial / print</option>
+                <option>Live event</option><option>Other</option>
+              </select>
+            </label>
+            <label class="field"><span>Dates</span>
+              <input type="text" name="dates" placeholder="Nov 12–13" required maxlength="80">
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Your name</span>
+              <input type="text" name="name" autocomplete="name" required maxlength="80">
+            </label>
+            <label class="field"><span>Company</span>
+              <input type="text" name="company" autocomplete="organization" maxlength="80">
+            </label>
+          </div>
+          <label class="field"><span>Your email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@studio.com" required>
+          </label>
+          <label class="field"><span>Anything else? <small>(optional)</small></span>
+            <textarea name="message" rows="3" maxlength="1500"></textarea>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Request a hold →</button>
+          <p class="form__status" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ STOP 04 — AGENTS ============ -->
+    <section class="section" id="agents" data-station="The Agents">
+      <div class="wrap">
+        <p class="eyebrow reveal">Stop 04 · The agents</p>
+        <h2 class="reveal">Built on trust, <em>passion</em> and results.</h2>
+        <ul class="agents" id="agents-list"></ul>
+      </div>
+    </section>
+
+    <!-- ============ STOP 05 — MEMBERSHIP ============ -->
+    <section class="section" id="membership" data-station="Membership">
+      <div class="wrap split">
+        <div class="pass-wrap reveal">
+          <div class="pass" id="pass">
+            <span class="logo logo--lg" aria-hidden="true">Third Rail <b>Talent</b></span>
+            <span class="pass__label">Third Rail Membership</span>
+            <span class="pass__num">MEMBER 0001</span>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow reveal">Stop 05 · More than a roster</p>
+          <h2 class="reveal">Private access. Real connection. <em>The long game.</em></h2>
+          <p class="section__lede reveal">Private access, industry connection, and a community made for the long game.</p>
+          <form class="form form--inline js-form reveal" data-success="You're on the list. We'll email you membership details.">
+            <input type="hidden" name="subject" value="Membership interest — Third Rail Talent website">
+            <input type="hidden" name="from_name" value="Third Rail Talent Website">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field-row">
+              <label class="field"><span>Your name</span>
+                <input type="text" name="name" autocomplete="name" required maxlength="80">
+              </label>
+              <label class="field"><span>Your email</span>
+                <input type="email" name="email" autocomplete="email" required>
+              </label>
+            </div>
+            <label class="field"><span>What do you do? <small>(optional)</small></span>
+              <input type="text" name="discipline" placeholder="Actor, writer, director…" maxlength="120">
+            </label>
+            <button class="btn btn--primary btn--block" type="submit">Get membership details →</button>
+            <p class="form__status" role="alert"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STOP 06 — JOIN ============ -->
+    <section class="section" id="join" data-station="Join Third Rail">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow reveal">Stop 06 · For talent</p>
+          <h2 class="reveal">Looking for <em>representation?</em></h2>
+          <p class="section__lede reveal">Submit your headshot and reel in two minutes. Paste links to your materials; we review every submission.</p>
+        </div>
+        <form class="form js-form reveal" data-success="Your submission is in. If it's a fit, an agent will reach out by email.">
+          <input type="hidden" name="subject" value="Talent submission — Third Rail Talent website">
+          <input type="hidden" name="from_name" value="Third Rail Talent Website">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field-row">
+            <label class="field"><span>Your name</span>
+              <input type="text" name="name" autocomplete="name" required maxlength="80">
+            </label>
+            <label class="field"><span>Your email</span>
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>What you do</span>
+              <select name="discipline" required>
+                <option value="">Choose one</option>
+                <option>Actor</option><option>Comedian</option><option>Performing artist</option><option>Model</option>
+                <option>Visual artist</option><option>Writer</option><option>Cinematographer</option>
+                <option>Creator / digital</option><option>Other</option>
+              </select>
+            </label>
+            <label class="field"><span>Based in</span>
+              <input type="text" name="city" placeholder="New York, NY" required maxlength="80">
+            </label>
+          </div>
+          <label class="field"><span>Headshot link</span>
+            <input type="url" name="headshot_link" placeholder="https://" required>
+          </label>
+          <label class="field"><span>Reel or portfolio link <small>(optional)</small></span>
+            <input type="url" name="reel_link" placeholder="https://">
+          </label>
+          <label class="field"><span>Instagram <small>(optional)</small></span>
+            <input type="text" name="instagram" placeholder="@handle" maxlength="60">
+          </label>
+          <label class="field"><span>A few lines about you <small>(optional)</small></span>
+            <textarea name="message" rows="3" maxlength="1500"></textarea>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Submit to Third Rail →</button>
+          <p class="form__status" role="alert"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <span class="logo logo--lg">Third Rail <b>Talent</b></span>
+        <p>New York, NY · Mon–Fri 9AM–6PM ET</p>
+        <p><a href="mailto:thirdrailtalent@gmail.com">thirdrailtalent@gmail.com</a></p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#roster">Roster</a>
+        <a href="#availability">Availability</a>
+        <a href="#agents">Agents</a>
+        <a href="#membership">Membership</a>
+        <a href="#join">Join</a>
+      </nav>
+      <div class="footer__end">
+        <p class="footer__last">Last stop. <em>Let's talk.</em></p>
+        <button class="btn btn--primary" type="button" data-open-call>Book a call</button>
+      </div>
+    </div>
+    <div class="wrap footer__legal">
+      <span>© 2026 Third Rail Talent</span>
+      <span>Website concept · Site by <a href="https://automative.work" target="_blank" rel="noopener">Automative</a></span>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY BAR (phones) ============ -->
+  <div class="sticky">
+    <a class="btn btn--primary" href="#availability">Check availability</a>
+    <a class="btn btn--dark" href="#join">Join Third Rail</a>
+  </div>
+
+  <!-- ============ BOOK A CALL / OFFICE HOURS DIALOG ============ -->
+  <dialog class="dialog" id="call-dialog" aria-labelledby="call-title">
+    <button class="dialog__close" type="button" aria-label="Close" data-close-call>×</button>
+    <p class="eyebrow">Office hours</p>
+    <h2 id="call-title">Book a <em>call.</em></h2>
+    <p class="dialog__lede">Tell us when works. An agent will confirm a time by email.</p>
+    <form class="form form--bare js-form" data-success="Request received. An agent will confirm a time by email.">
+      <input type="hidden" name="subject" value="Call request — Third Rail Talent website">
+      <input type="hidden" name="from_name" value="Third Rail Talent Website">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="field"><span>Agent</span>
+        <select name="agent" id="agent-select"></select>
+      </label>
+      <div class="field-row">
+        <label class="field"><span>Your name</span>
+          <input type="text" name="name" autocomplete="name" required maxlength="80">
+        </label>
+        <label class="field"><span>Your email</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+      </div>
+      <div class="field-row">
+        <label class="field"><span>I am</span>
+          <select name="i_am" required>
+            <option value="">Choose one</option>
+            <option>Casting</option><option>A brand or agency</option><option>Talent</option><option>Press</option><option>Other</option>
+          </select>
+        </label>
+        <label class="field"><span>Good times for you</span>
+          <input type="text" name="preferred_times" placeholder="Tue or Wed after 2pm ET" required maxlength="120">
+        </label>
+      </div>
+      <label class="field"><span>What's it about? <small>(optional)</small></span>
+        <textarea name="message" rows="2" maxlength="1000"></textarea>
+      </label>
+      <button class="btn btn--primary btn--block" type="submit">Request a call →</button>
+      <p class="form__status" role="alert"></p>
+    </form>
+  </dialog>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
