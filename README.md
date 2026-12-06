@@ -1,5 +1,7 @@
 # Third Rail Talent — website concept
 
+Live preview: https://stevenjeans.github.io/third-rail-talent/
+
 One-page pitch site for Third Rail Talent, built by Automative. Plain HTML, CSS and JavaScript. No build step.
 
 ## Preview locally
